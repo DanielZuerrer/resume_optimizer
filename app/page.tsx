@@ -6,8 +6,9 @@ import dynamic from "next/dynamic";
 const MasterDataStep = dynamic(() => import("./components/steps/MasterDataStep"), { ssr: false });
 const JobDescriptionStep = dynamic(() => import("./components/steps/JobDescriptionStep"), { ssr: false });
 const DiffStep = dynamic(() => import("./components/steps/DiffStep"), { ssr: false });
-const STEPS = ["Master Data", "Job Description", "Diff"];
-const SLUGS = ["master-data", "job-description", "diff"];
+const EditStep = dynamic(() => import("./components/steps/EditStep"), { ssr: false });
+const STEPS = ["Master Data", "Job Description", "Diff", "Edit"];
+const SLUGS = ["master-data", "job-description", "diff", "edit"];
 
 function slugToStep(slug: string) {
   const i = SLUGS.indexOf(slug);
@@ -108,6 +109,7 @@ export default function Page() {
             {i === 0 && <MasterDataStep />}
             {i === 1 && <JobDescriptionStep />}
             {i === 2 && <DiffStep />}
+            {i === 3 && <EditStep />}
           </div>
         ))}
       </div>
