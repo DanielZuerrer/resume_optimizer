@@ -1,17 +1,12 @@
 "use client";
 
 import { LocalStorage } from "@/app/lib/globals";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 export default function EditStep() {
-  const [value, setValue] = useState("");
+  const [value, setValue] = useState(() => localStorage.getItem(LocalStorage.optimizedData) ?? "");
   const [saved, setSaved] = useState(false);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  useEffect(() => {
-    const stored = localStorage.getItem(LocalStorage.optimizedData);
-    if (stored) setValue(stored);
-  }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
     const next = e.target.value;
