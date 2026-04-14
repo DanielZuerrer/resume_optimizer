@@ -1,0 +1,7 @@
+name: "John Smith"
+
+contact:
+  address: "Stanford, CA"
+  phone: "(123) 456-7890"
+  email: "john.smith@example.com"
+  linkedin: "johnsmith"

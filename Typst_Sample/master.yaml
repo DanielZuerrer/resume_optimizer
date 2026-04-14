@@ -1,0 +1,91 @@
+summary: "Senior software engineer with 10+ years of experience designing and delivering high-performance distributed systems, with deep expertise in real-time data pipelines and cloud-native infrastructure. Passionate about building reliable platforms that scale and mentoring engineers to grow."
+
+expertise:
+  - "Software Architecture"
+  - "Full-Stack Web Development"
+  - "Distributed Systems"
+  - "Cloud Computing"
+  - "Real-Time Data Pipelines"
+  - "Logging, Monitoring & Alerting (LMA)"
+  - "Software Performance"
+  - "Machine Learning (ML)"
+  - "DevOps & CI/CD"
+  - "Cross-Functional Teamwork"
+  - "Teaching Junior Engineers"
+  - "Stakeholder Management"
+
+skills:
+  - category: "Technologies"
+    skill-list:
+      - "Spring Boot"
+      - "REST"
+      - "Git"
+      - "Docker"
+      - "Kubernetes"
+      - "Pub/Sub"
+      - "Kafka"
+      - "AWS DynamoDB"
+      - "Redshift"
+      - "Redis"
+      - "Grafana"
+      - "Node.js"
+      - "React"
+      - "GraphQL"
+  - category: "Programming Languages"
+    skill-list:
+      - "Java"
+      - "Python"
+      - "TypeScript"
+      - "JavaScript"
+      - "SQL"
+      - "Go"
+
+experience:
+  - title: "Senior Software Engineer"
+    organization: "Tokko Mobility Inc. (Canada's leading urban transit analytics platform)"
+    location: "Toronto, Canada"
+    dates: "February 2021 - November 2025"
+    descriptions:
+      - "Designed and shipped a real-time fleet telemetry platform ingesting 2 billion events per day using Kafka and Apache Flink, reducing transit delay prediction latency by 60%"
+      - "Built ML-powered demand forecasting models integrated into backend microservices (Java, Spring Boot, Python), improving route efficiency and saving CAD 3,200,000 annually in operational costs"
+      - "Led a zero-downtime migration of legacy monolith to a Kubernetes-based microservices architecture on AWS, improving system uptime from 99.4% to 99.97%"
+      - "Mentored a team of 5 junior and mid-level engineers through code reviews, architecture sessions, and weekly 1-on-1s"
+      - "Collaborated with product, data science, and operations teams to define data contracts and API standards across the organization"
+
+  - title: "Engineering Team Lead"
+    organization: "Tokko Mobility Inc."
+    location: "Toronto, Canada"
+    dates: "June 2018 - January 2021"
+    descriptions:
+      - "Led a cross-functional team of 8 (engineers, a data analyst, and a product manager) delivering rider-facing and internal platform features"
+      - "Owned technical hiring, performance reviews, salary calibration, and career development for direct reports"
+      - "Defined service boundaries and system architecture for the data ingestion and reporting domain"
+      - "Drove adoption of observability tooling (Grafana, OpenTelemetry) across the engineering organization, cutting mean time to resolution (MTTR) by 45%"
+
+  - title: "Software Engineer"
+    organization: "Tokko Mobility Inc."
+    location: "Toronto, Canada"
+    dates: "September 2016 - May 2018"
+    descriptions:
+      - "Built a multi-tenant billing and invoicing engine processing over 500,000 transactions monthly with full audit logging and reconciliation"
+      - "Developed a real-time passenger count estimation system using sensor fusion and statistical modeling, achieving 94% accuracy across 1,200 vehicles"
+      - "Improved CI/CD pipeline speed by 70% by introducing parallelized test execution and containerized build environments"
+
+  - title: "Junior Software Engineer"
+    organization: "Nuvelo Systems"
+    location: "Montréal, Canada"
+    dates: "May 2014 - August 2016"
+    descriptions:
+      - "Built RESTful APIs and backend services for a SaaS workforce scheduling platform serving 300+ enterprise clients"
+      - "Developed an automated reporting pipeline that aggregated data from 12 sources into a unified analytics dashboard"
+      - "Contributed to a React frontend overhaul that reduced page load time by 40% and improved mobile responsiveness"
+
+education:
+  - degree: "Bachelor of Engineering in Software Engineering"
+    institution: "McGill University | Faculty of Engineering"
+    location: "Montréal, Canada"
+    dates: "September 2010 - April 2014"
+    descriptions:
+      - "Capstone project: Distributed task scheduling system with fault-tolerant leader election using Raft consensus"
+      - "Certification: AWS Certified Solutions Architect – Associate"
+      - "Certification: Certified Kubernetes Application Developer (CKAD)"
